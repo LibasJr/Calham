@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">SahamCalc</string>
+    <string name="app_subtitle">Kalkulator Saham BEI</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_lot">Lot</string>
+    <string name="nav_dividend">Dividen</string>
+    <string name="nav_profit">Profit</string>
+    <string name="nav_average">Average</string>
+    <string name="nav_more">Lainnya</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="cd_settings">Pengaturan fee sekuritas</string>
+    <string name="cd_history">Riwayat perhitungan</string>
+    <string name="cd_reset">Reset angka</string>
+    <string name="cd_copy">Salin hasil</string>
+    <string name="cd_save_history">Simpan ke riwayat</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_hero_background">Latar belakang grafik keuangan</string>
+    <string name="cd_delete_layer">Hapus lapisan pembelian</string>
+    <string name="cd_pick_date">Pilih tanggal pembayaran dividen</string>
+
+    <!-- Common Labels -->
+    <string name="label_reset">Reset</string>
+    <string name="label_save">Simpan</string>
+    <string name="label_copy">Salin</string>
+    <string name="label_close">Tutup</string>
+    <string name="label_apply">Terapkan</string>
+    <string name="msg_copied">Ringkasan berhasil disalin</string>
+    <string name="msg_saved_history">Tersimpan di riwayat sesi</string>
+
+    <!-- Settings & History -->
+    <string name="settings_title">Pengaturan Sekuritas &amp; Tampilan</string>
+    <string name="settings_broker_preset">Preset Fee Sekuritas</string>
+    <string name="settings_buy_fee">Fee Beli (%)</string>
+    <string name="settings_sell_fee">Fee Jual (%)</string>
+    <string name="settings_div_tax">Pajak Dividen Default (%)</string>
+    <string name="settings_theme">Mode Tampilan</string>
+    <string name="history_title">Riwayat Hitungan</string>
+    <string name="history_empty_title">Belum ada riwayat</string>
+    <string name="history_empty_desc">Tekan tombol Simpan pada hasil kalkulator untuk mencatat simulasi saham Anda.</string>
+    <string name="history_clear">Hapus Semua</string>
+
+    <!-- Lot Calculator -->
+    <string name="lot_title">Kalkulator Lot Saham</string>
+    <string name="lot_mode_from_shares">Lembar → Lot</string>
+    <string name="lot_mode_from_capital">Dari Modal</string>
+    <string name="lot_mode_from_lot">Lot → Dana</string>
+    <string name="lot_info_rule">1 Lot standar BEI = 100 lembar saham</string>
+
+    <!-- Dividend Calculator -->
+    <string name="div_title">Kalkulator Dividen</string>
+    <string name="div_mode_estimate">Hitung Dividen</string>
+    <string name="div_mode_target">Target Dividen</string>
+
+    <!-- Profit & Trading Cost Calculator -->
+    <string name="profit_title">Profit &amp; Biaya Perdagangan</string>
+    <string name="profit_mode_pl">Profit / Loss</string>
+    <string name="profit_mode_cost">Analisis Biaya</string>
+
+    <!-- Average Calculator -->
+    <string name="avg_title">Average Down / Up</string>
+    <string name="avg_mode_layers">Multi Beli</string>
+    <string name="avg_mode_target">Target Avg</string>
+
+    <!-- More Tools -->
+    <string name="more_title">Alat Investor Lainnya</string>
+    <string name="tool_cost_title">Analisis Biaya Perdagangan</string>
+    <string name="tool_cost_desc">Rincian lengkap komisi broker, pajak transaksi, levy bursa, dan materai per transaksi.</string>
+    <string name="tool_ara_arb_title">ARA &amp; ARB BEI</string>
+    <string name="tool_ara_arb_desc">Hitung batas Auto Rejection &amp; fraksi harga (tick size) hingga 5 hari beruntun.</string>
+    <string name="tool_compound_title">Nabung Saham (DCA)</string>
+    <string name="tool_compound_desc">Simulasi pertumbuhan investasi rutin &amp; efek bunga majemuk (compounding).</string>
+    <string name="tool_risk_reward_title">Risk / Reward &amp; Sizing</string>
+    <string name="tool_risk_reward_desc">Tentukan batas maksimal lot yang aman berdasarkan toleransi risiko &amp; stop loss.</string>
+    <string name="tool_valuation_title">Valuasi PER, PBV &amp; MOS</string>
+    <string name="tool_valuation_desc">Ukur harga wajar saham (Graham Number) dan Margin of Safety dari EPS &amp; BVPS.</string>
+</resources>

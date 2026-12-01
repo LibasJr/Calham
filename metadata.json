@@ -1,0 +1,6 @@
+{
+  "name": "SahamCalc",
+  "description": "Kalkulator saham Indonesia lengkap: hitung lot, dividen & yield, profit/loss, average down, ARA/ARB, compounding, risk/reward, dan valuasi saham.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
